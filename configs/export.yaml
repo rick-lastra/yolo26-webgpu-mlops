@@ -1,0 +1,16 @@
+model:
+  weights: "yolo26n.pt"
+  imgsz: 640
+  dynamic: false
+  simplify: true
+  nms: false
+  opset: 18
+
+outputs:
+  models_dir: "models"
+  metadata_path: "models/model_metadata.json"
+
+validation:
+  conf_threshold: 0.25
+  min_score_correlation: 0.99
+  benchmark_runs: 10

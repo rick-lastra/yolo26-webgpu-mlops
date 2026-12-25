@@ -7,7 +7,13 @@ name = "yolo26-webgpu-mlops"
 version = "0.1.0"
 description = "Pipeline MLOps de YOLO26 exportado a ONNX Runtime Web con aceleración WebGPU desplegado en GitHub Pages"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=1.26",
+    "onnxruntime>=1.20",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "ultralytics>=8.3",
+]
 
 [project.optional-dependencies]
 dev = [
