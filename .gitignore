@@ -1,0 +1,32 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Frontend / Node
+node_modules/
+web/node_modules/
+web/dist/
+
+# Datos crudos, tracking y pesos pesados
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+mlruns/
+mlartifacts/
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+
+# Notebooks / IDE / SO
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
