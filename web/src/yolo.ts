@@ -19,7 +19,9 @@ export interface YoloEngine {
 }
 
 export async function createYoloEngine(modelUrl: string): Promise<YoloEngine> {
-  ort.env.wasm.numThreads = window.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
+  ort.env.wasm.numThreads = 1;
+  ort.env.wasm.proxy = false;
+  ort.env.wasm.wasmPaths = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/";
 
   const hasWebGPU = "gpu" in navigator && Boolean(navigator.gpu);
   if (hasWebGPU) {
