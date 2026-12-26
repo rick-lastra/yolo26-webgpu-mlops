@@ -1,5 +1,14 @@
 # `yolo26-webgpu-mlops`
 
+[![Live Demo — GitHub Pages](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2ea44f?logo=githubpages&logoColor=white)](https://rick-lastra.github.io/yolo26-webgpu-mlops/)
+
+**Endpoint en vivo:** [https://rick-lastra.github.io/yolo26-webgpu-mlops/](https://rick-lastra.github.io/yolo26-webgpu-mlops/)
+
+[![CI and deploy to GitHub Pages](https://github.com/rick-lastra/yolo26-webgpu-mlops/actions/workflows/ci-deploy-pages.yml/badge.svg)](https://github.com/rick-lastra/yolo26-webgpu-mlops/actions/workflows/ci-deploy-pages.yml)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![ONNX Runtime Web](https://img.shields.io/badge/ONNX%20Runtime-Web-7B61FF?logo=onnx&logoColor=white)
+![WebGPU](https://img.shields.io/badge/Acceleration-WebGPU-00599C)
+
 ## 1. Resumen y objetivo de negocio
 
 Pipeline end-to-end de **Visión Computacional y MLOps** que exporta **Ultralytics YOLO26** (`nms=False`, detección *end-to-end*) a **ONNX**, valida su contrato de entrada/salida, registra benchmarks en **MLflow**, aplica un **Quality Gate** automatizado y despliega una aplicación web estática en **GitHub Pages** con inferencia **en el navegador** vía **ONNX Runtime Web + WebGPU** (con fallback automático a **WebAssembly / WASM**). El proyecto demuestra competencias clave de ingeniería ML/MLOps —reproducibilidad, control de calidad, tracking de experimentos, gobernanza y entrega sin costo de servidores GPU— listas para entornos reales de producción.
@@ -47,7 +56,6 @@ Valores de `models/model_metadata.json` y `docs/benchmark_report.json`:
 
 ## 5. Evidencia de ejecución (`docs/capturas/`)
 
-<details><summary>Ver capturas del procedimiento</summary>
 
 1. **Exportación y validación ONNX (`make export-fp32` / `make validate-onnx`):**
       ![Exportación ONNX FP32](docs/capturas/01_export_validate_a.png)
@@ -65,7 +73,8 @@ Valores de `models/model_metadata.json` y `docs/benchmark_report.json`:
 5. **Demo WebGPU con detección en webcam:**
       ![Demo WebGPU en webcam](docs/capturas/04_webgpu_demo_webcam.png)
 
-> La captura del workflow de GitHub Actions desplegando a GitHub Pages aún no está en `docs/capturas/`.
+6. **Workflow de GitHub Actions desplegando a GitHub Pages:**
+      ![GitHub Actions desplegando a GitHub Pages](docs/capturas/05_github_actions_pages.png)
 
 </details>
 
