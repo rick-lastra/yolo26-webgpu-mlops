@@ -1,4 +1,9 @@
-.PHONY: install format lint test export-fp32 validate-onnx benchmark quality-gate mlflow-ui clean
+NVM_BIN := $(shell ls -d $$HOME/.nvm/versions/node/*/bin 2>/dev/null | sort -V | tail -n 1)
+ifneq ($(NVM_BIN),)
+export PATH := $(NVM_BIN):$(PATH)
+endif
+
+.PHONY: install format lint test export-fp32 validate-onnx benchmark quality-gate mlflow-ui copy-model web-install web-dev web-build pipeline clean
 
 install:
 	python -m pip install --upgrade pip
@@ -30,6 +35,22 @@ quality-gate:
 mlflow-ui:
 	mlflow ui --backend-store-uri sqlite:///mlflow.db --host 127.0.0.1 --port 5000
 
+copy-model:
+	mkdir -p web/public/models
+	cp models/yolo26n_fp32.onnx web/public/models/yolo26n_fp32.onnx
+
+web-install:
+	cd web && npm install
+
+web-dev:
+	cd web && npm run dev
+
+web-build:
+	cd web && npm run build
+
+pipeline:
+	bash scripts/run_pipeline.sh
+
 clean:
 	find . -type d -name "__pycache__" -exec rm -rf {} +
-	rm -rf .pytest_cache .ruff_cache
+	rm -rf .pytest_cache .ruff_cache web/dist
