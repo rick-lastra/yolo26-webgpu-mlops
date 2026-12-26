@@ -1,0 +1,38 @@
+{
+  "generated_at_utc": "2026-12-26T04:14:41.675936+00:00",
+  "tracking_uri": "sqlite:///mlflow.db",
+  "experiment_name": "yolo26-webgpu-export",
+  "models": [
+    {
+      "model": "yolo26n_fp32.onnx",
+      "input_name": "images",
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "output_shape": [
+        1,
+        1000,
+        6
+      ],
+      "is_nms_free_format": true,
+      "avg_latency_ms_cpu": 45.98,
+      "p95_latency_ms_cpu": 62.41,
+      "num_detections": 1,
+      "top_detections": [
+        {
+          "x1": -0.17,
+          "y1": 0.55,
+          "x2": 637.09,
+          "y2": 642.68,
+          "confidence": 0.3627,
+          "class_id": 16
+        }
+      ],
+      "size_mb": 9.48
+    }
+  ]
+}

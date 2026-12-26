@@ -20,6 +20,8 @@ data/processed/*
 !data/processed/.gitkeep
 mlruns/
 mlartifacts/
+mlflow.db
+mlflow.db-journal
 *.pt
 *.pth
 *.onnx
