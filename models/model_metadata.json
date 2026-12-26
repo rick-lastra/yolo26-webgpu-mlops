@@ -1,7 +1,7 @@
 {
   "model_weights": "yolo26n.pt",
   "precision": "fp32",
-  "exported_at_utc": "2026-12-25T21:19:27.827630+00:00",
+  "exported_at_utc": "2026-12-26T05:50:58.856849+00:00",
   "imgsz": 640,
   "nms_arg": false,
   "dynamic": false,

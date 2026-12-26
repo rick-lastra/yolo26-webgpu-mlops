@@ -76,6 +76,12 @@ Valores de `models/model_metadata.json` y `docs/benchmark_report.json`:
 6. **Workflow de GitHub Actions desplegando a GitHub Pages:**
       ![GitHub Actions desplegando a GitHub Pages](docs/capturas/05_github_actions_pages.png)
 
+7. **Endpoint de GitHub Pages: detección en imagen**
+      ![Endpoint de GitHub Pages detectando objetos en una imagen](docs/capturas/06_webgpu_demo_imagen.png)
+
+8. **Endpoint de GitHub Pages: detección con webcam**
+      ![Endpoint de GitHub Pages detectando objetos con la webcam](docs/capturas/06_webgpu_demo_webcam.png)
+
 </details>
 
 ---
